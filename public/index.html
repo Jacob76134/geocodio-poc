@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Airstream Dealer Locator</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Airstream Dealer Locator</h1>
+    <p class="subtitle">Upload a CSV of dealer addresses and plot them on a map, geocoded live by <a href="https://www.geocod.io" target="_blank" rel="noopener">Geocodio</a>.</p>
+  </header>
+
+  <section class="controls">
+    <form id="upload-form">
+      <label class="file-label" for="csv-input">
+        <span id="file-name">Choose a CSV file&hellip;</span>
+        <input type="file" id="csv-input" name="file" accept=".csv" required />
+      </label>
+      <button type="submit" id="submit-btn">Geocode &amp; Plot</button>
+      <a id="sample-link" href="/sample-dealers.csv" download>Download sample CSV</a>
+    </form>
+    <div id="status" class="status" role="status"></div>
+    <details class="csv-guide">
+      <summary>CSV format</summary>
+      <p>Only an <code>address</code> column is required. <code>city</code>, <code>state</code>, and <code>postal_code</code> are recommended for accurate matches. <code>name</code>, <code>phone</code>, and <code>website</code> are optional and shown in the map popup. Headers are matched case-insensitively (e.g. <code>zip</code>/<code>zipcode</code>/<code>postal_code</code> all work). Extra columns are ignored.</p>
+    </details>
+  </section>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

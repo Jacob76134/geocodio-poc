@@ -1,0 +1,163 @@
+:root {
+  --ink: #1a1d23;
+  --muted: #5c6470;
+  --border: #dfe3e8;
+  --accent: #d6553a;
+  --accent-hover: #b8452e;
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+header {
+  padding: 1.5rem 2rem 1rem;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.subtitle a {
+  color: var(--accent);
+}
+
+.controls {
+  padding: 0 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+#upload-form {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.file-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--muted);
+  min-width: 220px;
+}
+
+.file-label input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+button#submit-btn {
+  padding: 0.6rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button#submit-btn:hover {
+  background: var(--accent-hover);
+}
+
+button#submit-btn:disabled {
+  background: var(--border);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+#sample-link {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.status {
+  font-size: 0.85rem;
+  color: var(--muted);
+  min-height: 1.2em;
+}
+
+.status.error {
+  color: #b3261e;
+}
+
+.status.success {
+  color: #2e7d32;
+}
+
+.csv-guide {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.csv-guide summary {
+  cursor: pointer;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.csv-guide p {
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+}
+
+.csv-guide code {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.05rem 0.3rem;
+  font-size: 0.8rem;
+}
+
+#map {
+  height: calc(100vh - 148px);
+  width: 100%;
+}
+
+.popup-name {
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+
+.popup-address {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.popup-meta {
+  font-size: 0.8rem;
+}
+
+.popup-meta a {
+  color: var(--accent);
+}

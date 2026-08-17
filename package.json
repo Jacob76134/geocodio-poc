@@ -1,0 +1,16 @@
+{
+  "name": "dealer-locator-geocodio",
+  "version": "1.0.0",
+  "description": "Upload a CSV of dealer addresses, geocode them with Geocodio, and plot them on a map.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.0"
+  }
+}
